@@ -15,13 +15,14 @@ Grab the latest builds from the
 [**Releases**](https://github.com/davidgonzalezh/kip-quest-releases/releases/latest)
 page:
 
-- **KipQuest-Windows-v1.0.0.zip** — unzip it and run `KipQuest.exe`
-  (Windows 10 or 11, 64-bit). No installation needed.
+- **KipQuest-Setup-v1.0.0.exe** — the Windows installer. Run it to install
+  Kip's Quest with Start-menu and desktop shortcuts and an uninstaller
+  (Windows 10 or 11, 64-bit). Recommended.
+- **KipQuest-Windows-v1.0.0.zip** — the portable build: unzip it and run
+  `KipQuest.exe`. No installation needed.
 - **KipQuest-SNES-v1.0.0.sfc** — the Super Nintendo ROM; play it in any SNES
   emulator (Snes9x, higan, bsnes or RetroArch).
 - **Kips-Quest-Manual.pdf** — the full player manual.
-
-A one-click Windows installer is on the way.
 
 ## Controls
 
